@@ -33,3 +33,4 @@ StorByte uses a local loopback listener:
 
 ```text
 [http://127.0.0.1:17832/oauth/callback](http://127.0.0.1:17832/oauth/callback)
+To override the default loopback port or callback path, set `STORBYTE_OAUTH_REDIRECT` in `apps/desktop/.env` (for example, `STORBYTE_OAUTH_REDIRECT=http://127.0.0.1:17832/oauth/callback`).
