@@ -27,3 +27,24 @@ GOOGLE_CLIENT_ID=your-id.apps.googleusercontent.com
 GOOGLE_CLIENT_SECRET=your-secret
 # Optional override (defaults to [http://127.0.0.1:17832/oauth/callback](http://127.0.0.1:17832/oauth/callback))
 # STORBYTE_OAUTH_REDIRECT=[http://127.0.0.1:17832/oauth/callback](http://127.0.0.1:17832/oauth/callback)
+```
+
+Full steps: [google-oauth.md](google-oauth.md)
+
+Prototype scopes: `https://www.googleapis.com/auth/drive` (read + write FS ops). Prefer tightening later.
+
+## Toolchains
+
+- Node.js 20+
+- Rust stable (`rustup`, prefer `x86_64-pc-windows-msvc`)
+- Go 1.22+ (optional API)
+- Docker Desktop (optional, for Postgres)
+
+## Run the desktop app
+
+```powershell
+cd apps\desktop
+copy .env.example .env
+npm install
+npm run tauri dev
+```

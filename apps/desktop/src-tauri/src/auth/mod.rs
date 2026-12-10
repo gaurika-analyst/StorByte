@@ -131,7 +131,7 @@ pub async fn connect_google_oauth(cancel: Arc<AtomicBool>) -> Result<(String, To
 
     let (tx, rx) = mpsc::channel::<Result<(String, String)>>();
     let expected_state = state.clone();
-    let expected_path = if callback_path.is_empty() {
+    let expected_path = if callback_path.is_empty() || callback_path == "/"{
         "/oauth/callback".to_string()
     } else {
         callback_path.clone()
